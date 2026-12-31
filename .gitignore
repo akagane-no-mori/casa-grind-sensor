@@ -1,0 +1,4 @@
+firmware/include/secrets.h
+.pio/
+__pycache__/
+.DS_Store
