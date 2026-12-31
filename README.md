@@ -129,10 +129,11 @@ With the camera about 12 cm behind the grinder, the display showed 8.99, 9.48 an
 
 ![Top: photo of the front. Middle: image from the rear camera. Bottom: displayed value](docs/images/rear_check.jpg)
 
+While grinding one dose, with the camera still behind the grinder, the display showed 9.18 before, 9.19 during and 9.19 after (one reading each).
+
 One shot confirmed that a value sent by the board ends up in the shot history (2026-12-31, stored as `9.20`).
 
 **Not checked yet**
-- Vibration while grinding
 - The camera at the side, and grinders whose numbers grow clockwise (both work in simulated images)
 - How much the value shifts when the camera is moved a lot (calibrate again to be safe)
 - Dirt on the tape and stretching over time
